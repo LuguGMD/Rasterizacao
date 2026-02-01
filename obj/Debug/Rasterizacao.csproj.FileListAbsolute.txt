@@ -1,0 +1,7 @@
+C:\Users\Gustavo\Desktop\AtividadeLab1\Rasterizacao\Rasterizacao\bin\Debug\Rasterizacao.exe.config
+C:\Users\Gustavo\Desktop\AtividadeLab1\Rasterizacao\Rasterizacao\bin\Debug\Rasterizacao.exe
+C:\Users\Gustavo\Desktop\AtividadeLab1\Rasterizacao\Rasterizacao\bin\Debug\Rasterizacao.pdb
+C:\Users\Gustavo\Desktop\AtividadeLab1\Rasterizacao\Rasterizacao\obj\Debug\Rasterizacao.csproj.AssemblyReference.cache
+C:\Users\Gustavo\Desktop\AtividadeLab1\Rasterizacao\Rasterizacao\obj\Debug\Rasterizacao.csproj.CoreCompileInputs.cache
+C:\Users\Gustavo\Desktop\AtividadeLab1\Rasterizacao\Rasterizacao\obj\Debug\Rasterizacao.exe
+C:\Users\Gustavo\Desktop\AtividadeLab1\Rasterizacao\Rasterizacao\obj\Debug\Rasterizacao.pdb
